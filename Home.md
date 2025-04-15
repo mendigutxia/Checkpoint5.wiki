@@ -6,7 +6,7 @@ Un **condicional** en Python (y en general, en cualquier lenguaje de programaci√
 Represent√°ndolo con un diagrama de flujo:  
 
 <div align="center">
-    <img src="condicional.jpg" alt="Condicionales" width=550>
+    <img src="https://github.com/mendigutxia/Checkpoint5/tree/main/imagenes/condicional.jpg" alt="Condicionales" width=550>
 </div>
 
 La sintaxis de las estructuras condicionales existentes en Python son 3
